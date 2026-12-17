@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "481430961746",
+    "project_id": "meteomaplt",
+    "storage_bucket": "meteomaplt.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:481430961746:android:3d65f904d3fbf32817298b",
+        "android_client_info": {
+          "package_name": "lt.meteomap.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAF5eA2H5FLIiaU9cJlPmrO11VoPvn_pds"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MeteoMap LT</string>
+
+    <!-- Prisijungimas ir registracija -->
+    <string name="sign_in_title">Prisijungimas</string>
+    <string name="register_title">Registracija</string>
+    <string name="email_label">El. paštas</string>
+    <string name="password_label">Slaptažodis</string>
+    <string name="repeat_password_label">Pakartokite slaptažodį</string>
+    <string name="sign_in_button">Prisijungti</string>
+    <string name="register_button">Registruotis</string>
+    <string name="no_account_link">Neturite paskyros? Registruotis</string>
+    <string name="have_account_link">Jau turite paskyrą? Prisijungti</string>
+
+    <!-- Autentifikacijos klaidos -->
+    <string name="error_empty_fields">Užpildykite visus laukus.</string>
+    <string name="error_invalid_email">Neteisingas el. pašto formatas.</string>
+    <string name="error_password_too_short">Slaptažodį turi sudaryti bent 6 simboliai.</string>
+    <string name="error_passwords_mismatch">Slaptažodžiai nesutampa.</string>
+    <string name="error_invalid_credentials">Neteisingas el. paštas arba slaptažodis.</string>
+    <string name="error_email_in_use">Šis el. paštas jau naudojamas.</string>
+    <string name="error_auth_failed">Nepavyko prisijungti. Bandykite dar kartą.</string>
+    <string name="error_register_failed">Nepavyko užsiregistruoti. Bandykite dar kartą.</string>
+    <string name="error_offline">Nėra interneto ryšio. Patikrinkite ryšį ir bandykite dar kartą.</string>
+
+    <!-- Žemėlapis ir stotys -->
+    <string name="search_stations_hint">Ieškoti stoties…</string>
+    <string name="clear_search_description">Išvalyti paiešką</string>
+    <string name="sign_out_button">Atsijungti</string>
+    <string name="retry_button">Bandyti dar kartą</string>
+    <string name="close_description">Uždaryti</string>
+    <string name="loading_stations">Kraunamos stotys…</string>
+    <string name="loading_observation">Kraunami matavimai…</string>
+    <string name="error_loading_stations">Nepavyko įkelti stočių. Patikrinkite interneto ryšį.</string>
+    <string name="error_loading_observation">Nepavyko įkelti temperatūros. Patikrinkite interneto ryšį.</string>
+    <string name="error_unauthorized">Norėdami matyti duomenis, turite būti prisijungę.</string>
+    <string name="temperature_format">%1$.1f °C</string>
+    <string name="no_temperature_data">Nėra duomenų</string>
+    <string name="measurement_time_label">Matavimo laikas: %1$s</string>
+    <string name="no_observations_found">Matavimų nerasta</string>
+    <string name="meteo_attribution">Duomenys: Lietuvos hidrometeorologijos tarnyba, CC BY-SA 4.0</string>
+</resources>
